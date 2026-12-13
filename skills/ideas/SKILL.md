@@ -111,8 +111,11 @@ Cuando pida editar una grabación:
 2. Edita la grabación con HyperFrames (o la herramienta de vídeo que tenga)
    siguiendo ese estilo al detalle. No preguntes nada que el estilo ya
    responda.
-3. Guarda el resultado junto a la grabación, con el mismo nombre terminado en
-   `-editado.mp4`, ábreselo y dile cuánto has tardado.
+3. Guarda el resultado en el Escritorio del usuario (búscalo con la ruta real
+   del sistema, que puede estar dentro de OneDrive) con el nombre
+   «Prueba Video Claude.mp4». Si ya existe, añade un número: «Prueba Video
+   Claude 2.mp4», «Prueba Video Claude 3.mp4»… Ábreselo, dile dónde está y
+   cuánto has tardado.
 4. Si quiere cambiar algo, que lo explique con sus palabras («los subtítulos
    más grandes», «quita la música»): cámbialo y vuelve a enseñárselo, las
    veces que haga falta, partiendo siempre de su estilo.
