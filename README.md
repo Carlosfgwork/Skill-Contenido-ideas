@@ -1,12 +1,14 @@
 # Ideas de contenido para su negocio
 
-Una skill para Claude Code que le propone ideas de contenido para redes
-sociales pensadas para su negocio: el gancho, el formato, la estructura y la
-llamada a la acción de cada publicación.
+Una skill para Claude Code que aprende cómo edita usted sus vídeos, edita sus
+grabaciones nuevas con ese mismo estilo y le propone ideas de contenido para
+redes sociales pensadas para su negocio.
 
-La primera vez le hace unas preguntas rápidas sobre su negocio y guarda una
-ficha. A partir de ahí, cada tanda de ideas tiene en cuenta esa ficha, las
-ideas que ya le propuso y lo que mejor le ha funcionado.
+La primera vez solo le pregunta una cosa: dónde está un vídeo suyo ya
+editado. De ese vídeo saca su estilo de edición (cortes, subtítulos, textos,
+música, colores) y qué hace su negocio, y lo guarda. A partir de ahí, cada
+vídeo que le pida editar sale con su estilo, y si quiere cambiar algo basta
+con decirlo con sus palabras hasta que quede a su gusto.
 
 ## Instalación
 
@@ -26,10 +28,12 @@ npx skills add Carlosfgwork/Skill-Contenido-ideas
 
 | Escriba | Qué hace |
 | --- | --- |
-| `/ideas` | Cinco ideas nuevas |
+| `/ideas` | La primera vez, aprende su estilo; después, cinco ideas nuevas |
+| «Edita este vídeo con mi estilo» | Edita la grabación que arrastre al chat con su estilo |
+| `/ideas estilo` | Aprende su estilo con otro vídeo |
 | `/ideas semana` | Un plan de publicaciones para la semana |
 | `/ideas sobre <tema>` | Ideas sobre una oferta, una fecha o una duda concreta |
-| `/ideas ficha` | Crea o cambia la ficha de su negocio |
+| `/ideas ficha` | Ve o corrige los datos de su negocio |
 | `/ideas resultados` | Apunta cómo le fue una publicación |
 
 También puede pedirlo con sus palabras, por ejemplo «dame ideas para Instagram

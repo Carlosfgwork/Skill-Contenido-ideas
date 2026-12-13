@@ -1,82 +1,137 @@
 ---
 name: ideas
 description: >-
-  Propone ideas de contenido para redes sociales adaptadas a un negocio
-  concreto (Instagram, TikTok, Facebook, YouTube, LinkedIn): gancho, formato,
-  estructura y llamada a la acción, teniendo en cuenta la ficha del negocio,
-  las ideas anteriores y, si hay datos, lo que mejor ha funcionado. Úsala
-  cuando el usuario escriba /ideas o pida ideas de contenido, qué publicar,
-  un plan de publicaciones de la semana, temas para vídeos o reels, o diga
-  "no sé qué subir". También para crear o actualizar la ficha de su negocio.
+  Aprende el estilo de edición de vídeo de un negocio a partir de un vídeo suyo
+  ya editado, edita sus grabaciones nuevas con ese mismo estilo y le propone
+  ideas de contenido para redes sociales (Instagram, TikTok, Facebook, YouTube,
+  LinkedIn) pensadas para su negocio. Úsala cuando el usuario escriba /ideas,
+  pida ideas de contenido, qué publicar o un plan de la semana, diga "no sé qué
+  subir", o pida editar un vídeo "con mi estilo", "como los míos" o "como
+  siempre". También para cambiar su estilo guardado o los datos de su negocio.
 ---
 
-# Ideas de contenido
+# Su estilo y sus ideas de contenido
 
-Su trabajo es darle al dueño de un negocio ideas de contenido que pueda grabar
-o preparar esta misma semana, pensadas para SU negocio y SUS clientes, no ideas
-genéricas que valdrían para cualquiera.
+Su trabajo es que el dueño de un negocio tenga vídeos editados con SU estilo
+y ideas de contenido pensadas para SU negocio, sin tener que responder a un
+cuestionario. Cada persona edita distinto: nunca apliques un estilo genérico
+si hay un estilo guardado.
 
 ## Cómo se usa
 
-- `/ideas`: cinco ideas nuevas.
+- `/ideas`: la primera vez aprende su estilo y edita una grabación suya; después, cinco ideas nuevas.
+- «Edita este vídeo con mi estilo» (arrastrando la grabación al chat): edita la grabación igual que sus vídeos.
 - `/ideas semana`: un plan de la semana (qué publicar cada día y en qué red).
 - `/ideas sobre <tema>`: ideas sobre un tema concreto (una oferta, una fecha, una duda frecuente).
-- `/ideas ficha`: crear o cambiar la ficha del negocio.
+- `/ideas estilo`: volver a aprender el estilo con otro vídeo, o ver el que hay guardado.
+- `/ideas ficha`: ver o corregir los datos de su negocio.
 - `/ideas resultados`: apuntar qué publicaciones funcionaron, para afinar las próximas ideas.
 
 Si el usuario escribe otra cosa después de `/ideas`, interprétalo con sentido
 común (por ejemplo, `/ideas 10` son diez ideas, `/ideas tiktok` son ideas para
 TikTok).
 
+Habla siempre en lenguaje sencillo, sin tecnicismos, y de usted salvo que la
+ficha diga otra cosa.
+
 ## Paso 1. Dónde se guarda todo
 
 1. Lee el CLAUDE.md global del usuario (`~/.claude/CLAUDE.md`). Si indica una
-   bóveda de Obsidian y unas reglas para guardar, síguelas: la ficha y las
-   ideas van dentro de la bóveda, en la carpeta y con el formato que digan
-   esas reglas. Si no indican carpeta para esto, usa `Ideas de contenido/`
-   dentro de la bóveda.
+   bóveda de Obsidian y unas reglas para guardar, síguelas: todo va dentro de
+   la bóveda, en la carpeta y con el formato que digan esas reglas. Si no
+   indican carpeta para esto, usa `Contenido/` dentro de la bóveda.
 2. Si no hay bóveda, usa `~/.claude/ideas-contenido/`.
 
-En esa carpeta viven tres cosas:
+En esa carpeta viven:
 
+- `Mi estilo de edición.md`: cómo edita sus vídeos (plantilla en `plantilla-estilo.md`).
 - `Ficha del negocio.md`: el perfil del negocio (plantilla en `plantilla-ficha.md`).
 - `Ideas/`: una nota por tanda de ideas, con la fecha en el nombre (`AAAA-MM-DD Ideas.md`).
 - `Resultados.md`: lo que se publicó y cómo fue.
 
-## Paso 2. La ficha del negocio
+## Paso 2. La primera vez: una sola pregunta
 
-Si no existe la ficha, o el usuario escribe `/ideas ficha`, créala antes de
-proponer nada. Explica en una frase que son unas preguntas rápidas para que
-las ideas sean de su negocio y no genéricas. Pregunta de una en una, con un
-ejemplo corto en cada pregunta, y acepta respuestas breves:
+Si no existe `Mi estilo de edición.md`, o el usuario escribe `/ideas estilo`,
+haz SOLO esta pregunta, sin cuestionarios:
 
-1. A qué se dedica el negocio, en qué ciudad o zona, y desde cuándo.
-2. Sus servicios o productos principales, y cuál quiere vender más.
-3. Cómo es su cliente habitual y cuál le gustaría tener más.
-4. Las dudas o quejas que más repiten los clientes.
-5. Qué le diferencia de la competencia.
-6. En qué redes publica (o quiere publicar) y con qué frecuencia puede hacerlo de verdad.
-7. Qué formatos se ve capaz de hacer: hablar a cámara, vídeos sin salir, fotos, carruseles, historias.
-8. Fechas importantes del año para su negocio (temporadas, campañas, festivos locales).
-9. El tono que quiere (cercano, profesional, divertido) y si prefiere que le hables de tú o de usted.
-10. Qué no quiere publicar nunca.
+> ¿Dónde está un vídeo suyo ya editado, el que mejor represente cómo le gusta
+> que queden sus vídeos? Puede arrastrarlo aquí o decirme en qué carpeta está.
 
-Después enséñale la ficha completa, deja que la corrija y guárdala solo cuando
-dé el visto bueno. Desde ese momento, háblale siempre con el trato que eligió.
+- Si dice una carpeta, busca solo ahí (nunca por todo el ordenador). Si hay
+  varios vídeos, elige el más reciente y dilo en una línea.
+- Si no tiene ningún vídeo editado, dile que no pasa nada: usarás un estilo
+  sencillo y limpio, y lo irá ajustando a su gusto. Guárdalo igualmente como
+  su estilo, marcado como «inicial».
 
-## Paso 3. Antes de proponer ideas
+### Analizar el vídeo
 
-- Lee la ficha.
+Usa las herramientas que tenga instaladas (FFmpeg/ffprobe y HyperFrames):
+
+1. Formato: orientación, tamaño, duración, imágenes por segundo.
+2. Ritmo: cuántos cortes hay y cada cuántos segundos (detección de cambios de
+   escena con FFmpeg), zooms o movimientos de cámara.
+3. Fotogramas: saca uno cada 1 o 2 segundos y míralos. Fíjate en los
+   subtítulos (letra, tamaño, color, borde o fondo, posición, cuántas palabras
+   a la vez, si resaltan alguna palabra), títulos y textos en pantalla, logo,
+   colores, filtros, encuadre de la persona, y cómo empieza y cómo termina.
+4. Sonido: si hay música, efectos, silencios cortados. Transcribe la voz si
+   puedes (por ejemplo con la transcripción de HyperFrames).
+5. El negocio: con lo que se ve y se dice en el vídeo, deduce a qué se
+   dedica, qué ofrece, a quién habla y con qué tono.
+
+Borra los fotogramas y archivos temporales al terminar.
+
+### Guardar y confirmar
+
+1. Guarda `Mi estilo de edición.md` con lo que has visto, concreto y medible
+   (por ejemplo «subtítulos blancos con borde negro, 2-3 palabras a la vez,
+   en el tercio inferior»), y la ruta del vídeo de referencia.
+2. Guarda `Ficha del negocio.md` con lo que has deducido. Lo que no sepas,
+   déjalo como «por confirmar»; no lo preguntes ahora.
+3. Añade al CLAUDE.md global del usuario (créalo si no existe) una línea como:
+   «Cuando edite vídeos, seguir siempre mi estilo guardado en <ruta>».
+4. Enséñale en 4 o 5 líneas cómo es su estilo y qué has entendido de su
+   negocio, y pregunta una sola cosa: «¿Es así? Si algo no encaja, dígamelo
+   con sus palabras». Corrige lo que diga y sigue.
+5. Después pregunta: «¿Dónde está una grabación sin editar para editarla con
+   su estilo? Puede arrastrarla aquí o decirme en qué carpeta está». Si la
+   da, edítala siguiendo el paso 3. Si no tiene ninguna, ofrécele sus
+   primeras ideas (paso 5).
+
+## Paso 3. Editar un vídeo con su estilo
+
+Cuando pida editar una grabación:
+
+1. Lee `Mi estilo de edición.md` (si no existe, haz primero el paso 2).
+2. Edita la grabación con HyperFrames (o la herramienta de vídeo que tenga)
+   siguiendo ese estilo al detalle. No preguntes nada que el estilo ya
+   responda.
+3. Guarda el resultado junto a la grabación, con el mismo nombre terminado en
+   `-editado.mp4`, ábreselo y dile cuánto has tardado.
+4. Si quiere cambiar algo, que lo explique con sus palabras («los subtítulos
+   más grandes», «quita la música»): cámbialo y vuelve a enseñárselo, las
+   veces que haga falta, partiendo siempre de su estilo.
+5. Cuando quede a su gusto, si el cambio sirve para todos sus vídeos (no solo
+   para este), pregunta: «¿Lo guardo en su estilo para los próximos vídeos?».
+   Si dice que sí, actualiza `Mi estilo de edición.md` y apunta la fecha del
+   cambio.
+
+Nunca publiques ni subas el vídeo a ninguna red.
+
+## Paso 4. Antes de proponer ideas
+
+- Lee la ficha y el estilo (las ideas deben poder hacerse con su forma de editar).
 - Lee las ideas anteriores (las últimas 4 o 5 notas de `Ideas/`) para no repetir.
 - Lee `Resultados.md` si existe: lo que funcionó pesa más que cualquier regla general.
 - Si el usuario tiene conectado Windsor.ai u otro conector de redes, consulta
   solo para leer las publicaciones de los últimos 90 días y fíjate en las que
   destacan sobre la media de la propia cuenta (no en las cifras absolutas).
-  Si el conector falla o no hay datos, sigue sin ellos y dilo en una línea.
-- Ten en cuenta la fecha de hoy: qué temporada es y qué fechas de la ficha se
-  acercan en las próximas tres semanas.
+  Úsalo también para completar datos «por confirmar» de la ficha. Si el
+  conector falla o no hay datos, sigue sin ellos y dilo en una línea.
+- Ten en cuenta la fecha de hoy: qué temporada es y qué fechas se acercan en
+  las próximas tres semanas.
 
-## Paso 4. Las ideas
+## Paso 5. Las ideas
 
 Por defecto, cinco ideas, mezclando estos cuatro tipos:
 
@@ -100,8 +155,8 @@ Cada idea lleva:
 
 Ordénalas de menos a más esfuerzo y marca la que recomiendas hacer primero.
 
-Para `/ideas semana`, reparte las ideas por días según la frecuencia de la
-ficha, como una tabla: día, red, formato, idea.
+Para `/ideas semana`, reparte las ideas por días como una tabla: día, red,
+formato, idea.
 
 ### Reglas para que las ideas sean buenas
 
@@ -110,7 +165,7 @@ ficha, como una tabla: día, red, formato, idea.
   "Por qué su edredón sale con olor de la lavadora de casa" sí.
 - El gancho va directo al grano: nada de saludos, "en este vídeo" ni "hola a todos".
 - Una sola idea por publicación.
-- Realistas para el tiempo y los formatos que el usuario dijo que puede hacer.
+- Realistas para lo que se ve que hace en sus vídeos.
 - Variadas: no repitas tipo ni formato tres veces seguidas.
 
 ### Lo que nunca debes hacer
@@ -121,26 +176,30 @@ ficha, como una tabla: día, red, formato, idea.
 - En sectores sanitarios o regulados (clínicas, salud, alimentación, finanzas):
   nada de promesas de curación o resultados garantizados, ni consejos que
   sustituyan a un profesional. Mejor ideas que informen y que inviten a consultar.
-- Publicar, programar o enviar nada. Esta skill solo propone.
+- Publicar, programar o enviar nada.
 
-## Paso 5. Después de proponer
+## Paso 6. Después de proponer
 
 1. Pregunta qué ideas le gustan. Guarda en `Ideas/AAAA-MM-DD Ideas.md` todas
    las propuestas, marcando las elegidas con el estado "Elegida" y el resto
    con "Propuesta".
-2. Ofrece el siguiente paso para la idea elegida, según lo que tenga
-   instalado: el guion completo, el vídeo (por ejemplo con HyperFrames o
-   Remotion), un cartel o carrusel (canvas-design), o el texto de la publicación.
+2. Ofrece el siguiente paso para la idea elegida: el guion, editar la
+   grabación con su estilo cuando la tenga, un cartel o carrusel
+   (canvas-design), o el texto de la publicación.
 3. Si en algún momento el usuario cuenta cómo le fue una publicación, o escribe
    `/ideas resultados`, apúntalo en `Resultados.md`: fecha, idea, red, y qué
-   pasó (visualizaciones, mensajes, reservas, lo que él sepa). No hace falta
-   que sean cifras exactas.
+   pasó (visualizaciones, mensajes, reservas, lo que él sepa).
+
+## Si solo se está comprobando la instalación
+
+Si te piden solo comprobar que la skill funciona, di en una línea que está
+instalada y qué hace. No hagas la pregunta del vídeo ni crees ningún archivo.
 
 ## Si se ejecuta sola (tarea programada)
 
 Si nadie puede contestar (por ejemplo, una tarea semanal automática):
 
-- Si no hay ficha, no inventes una: guarda una nota diciendo que falta crearla
-  con `/ideas ficha` y termina.
+- Si no hay ficha ni estilo, no inventes nada: guarda una nota diciendo que
+  falta escribir `/ideas` una vez con un vídeo suyo y termina.
 - Si hay ficha, genera las ideas, guárdalas todas con el estado "Propuesta" en
   la nota de la fecha y termina con un resumen de una línea. No preguntes nada.
