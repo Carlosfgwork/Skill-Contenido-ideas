@@ -19,11 +19,11 @@ si hay un estilo guardado.
 
 ## Cómo se usa
 
-- `/ideas`: la primera vez aprende su estilo y edita una grabación suya; después, cinco ideas nuevas.
-- «Edita este vídeo con mi estilo» (arrastrando la grabación al chat): edita la grabación igual que sus vídeos.
+- `/ideas`: la primera vez aprende su estilo y edita una grabación suya; después, cinco ideas nuevas, sin volver a preguntar por vídeos.
+- «Edita este vídeo» (una frase normal, no un comando, arrastrando la grabación al chat): edita la grabación con su estilo guardado.
 - `/ideas semana`: un plan de la semana (qué publicar cada día y en qué red).
 - `/ideas sobre <tema>`: ideas sobre un tema concreto (una oferta, una fecha, una duda frecuente).
-- `/ideas estilo`: volver a aprender el estilo con otro vídeo, o ver el que hay guardado.
+- `/ideas estilo`: cambiar de estilo con otro vídeo editado (sustituye el guardado), o ver el que hay guardado.
 - `/ideas ficha`: ver o corregir los datos de su negocio.
 - `/ideas resultados`: apuntar qué publicaciones funcionaron, para afinar las próximas ideas.
 
@@ -51,8 +51,9 @@ En esa carpeta viven:
 
 ## Paso 2. La primera vez: una sola pregunta
 
-Si no existe `Mi estilo de edición.md`, o el usuario escribe `/ideas estilo`,
-haz SOLO esta pregunta, sin cuestionarios:
+Si no existe `Mi estilo de edición.md`, haz SOLO esta pregunta, sin
+cuestionarios (si ya existe y escribe `/ideas estilo`, ve a «Cambiar de
+estilo», más abajo):
 
 > ¿Dónde están sus dos vídeos: uno suyo ya editado (el que mejor represente
 > cómo le gusta que queden) y una grabación sin editar? Puede arrastrarlos
@@ -102,6 +103,23 @@ Borra los fotogramas y archivos temporales al terminar.
    respuesta.
 5. Edita la grabación sin editar siguiendo el paso 3, sin más preguntas.
    Al terminar, ofrécele en una línea sus primeras ideas (paso 5).
+
+### Cambiar de estilo (`/ideas estilo`)
+
+Cuando ya hay un estilo guardado:
+
+- Si solo quiere verlo («¿qué estilo tengo?»), resúmeselo en 4 o 5 líneas.
+- Si no, haz SOLO esta pregunta: «¿Dónde está el vídeo editado con el estilo
+  nuevo? Puede arrastrarlo aquí o decirme en qué carpeta está.» No pidas
+  grabación sin editar.
+- Analízalo como en «Analizar el vídeo» (sin tocar la ficha del negocio,
+  salvo que lo pida).
+- Antes de guardar, avísale en una línea: «A partir de ahora editaré sus
+  vídeos con este estilo nuevo. El anterior lo guardo como copia, por si
+  quiere volver.» Guarda el antiguo como `Mi estilo de edición (anterior
+  AAAA-MM-DD).md` y sustituye `Mi estilo de edición.md` por el nuevo.
+- Enséñale en 4 o 5 líneas el estilo nuevo. Si quiere volver al anterior,
+  restaura la copia.
 
 ## Paso 3. Editar un vídeo con su estilo
 

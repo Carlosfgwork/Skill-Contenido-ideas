@@ -29,8 +29,8 @@ npx skills add Carlosfgwork/Skill-Contenido-ideas
 | Escriba | Qué hace |
 | --- | --- |
 | `/ideas` | La primera vez, aprende su estilo; después, cinco ideas nuevas |
-| «Edita este vídeo con mi estilo» | Edita la grabación que arrastre al chat con su estilo |
-| `/ideas estilo` | Aprende su estilo con otro vídeo |
+| «Edita este vídeo» (frase, no comando) | Edita la grabación que arrastre al chat con su estilo guardado |
+| `/ideas estilo` | Cambia su estilo por el de otro vídeo editado (guarda copia del anterior) |
 | `/ideas semana` | Un plan de publicaciones para la semana |
 | `/ideas sobre <tema>` | Ideas sobre una oferta, una fecha o una duda concreta |
 | `/ideas ficha` | Ve o corrige los datos de su negocio |
