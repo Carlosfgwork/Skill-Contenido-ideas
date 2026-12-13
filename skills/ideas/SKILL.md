@@ -54,11 +54,18 @@ En esa carpeta viven:
 Si no existe `Mi estilo de edición.md`, o el usuario escribe `/ideas estilo`,
 haz SOLO esta pregunta, sin cuestionarios:
 
-> ¿Dónde está un vídeo suyo ya editado, el que mejor represente cómo le gusta
-> que queden sus vídeos? Puede arrastrarlo aquí o decirme en qué carpeta está.
+> ¿Dónde están sus dos vídeos: uno suyo ya editado (el que mejor represente
+> cómo le gusta que queden) y una grabación sin editar? Puede arrastrarlos
+> aquí o decirme en qué carpeta están.
 
-- Si dice una carpeta, busca solo ahí (nunca por todo el ordenador). Si hay
-  varios vídeos, elige el más reciente y dilo en una línea.
+- Si ya los ha arrastrado o dicho dónde están, no preguntes nada.
+- Si dice una carpeta, busca solo ahí (nunca por todo el ordenador). Distingue
+  tú cuál es el editado (subtítulos, textos, cortes) y cuál la grabación
+  (sin nada encima); si hay más vídeos, elige los más recientes. Dilo en una
+  línea y sigue sin esperar.
+- Si solo da un vídeo editado, aprende el estilo y, al terminar, pídele la
+  grabación. Si solo da una grabación, edítala con un estilo sencillo y
+  limpio y guárdalo como su estilo «inicial».
 - Si no tiene ningún vídeo editado, dile que no pasa nada: usarás un estilo
   sencillo y limpio, y lo irá ajustando a su gusto. Guárdalo igualmente como
   su estilo, marcado como «inicial».
@@ -91,12 +98,10 @@ Borra los fotogramas y archivos temporales al terminar.
 3. Añade al CLAUDE.md global del usuario (créalo si no existe) una línea como:
    «Cuando edite vídeos, seguir siempre mi estilo guardado en <ruta>».
 4. Enséñale en 4 o 5 líneas cómo es su estilo y qué has entendido de su
-   negocio, y pregunta una sola cosa: «¿Es así? Si algo no encaja, dígamelo
-   con sus palabras». Corrige lo que diga y sigue.
-5. Después pregunta: «¿Dónde está una grabación sin editar para editarla con
-   su estilo? Puede arrastrarla aquí o decirme en qué carpeta está». Si la
-   da, edítala siguiendo el paso 3. Si no tiene ninguna, ofrécele sus
-   primeras ideas (paso 5).
+   negocio, y añade: «Si algo no encaja, dígamelo cuando quiera». No esperes
+   respuesta.
+5. Edita la grabación sin editar siguiendo el paso 3, sin más preguntas.
+   Al terminar, ofrécele en una línea sus primeras ideas (paso 5).
 
 ## Paso 3. Editar un vídeo con su estilo
 
@@ -111,10 +116,10 @@ Cuando pida editar una grabación:
 4. Si quiere cambiar algo, que lo explique con sus palabras («los subtítulos
    más grandes», «quita la música»): cámbialo y vuelve a enseñárselo, las
    veces que haga falta, partiendo siempre de su estilo.
-5. Cuando quede a su gusto, si el cambio sirve para todos sus vídeos (no solo
-   para este), pregunta: «¿Lo guardo en su estilo para los próximos vídeos?».
-   Si dice que sí, actualiza `Mi estilo de edición.md` y apunta la fecha del
-   cambio.
+5. Si el cambio sirve claramente para todos sus vídeos (por ejemplo, el
+   tamaño o el color de los subtítulos), o el usuario dice «guárdalo en mi
+   estilo», actualiza `Mi estilo de edición.md` y apunta la fecha del
+   cambio. Avísale en una línea: «Lo he guardado en su estilo».
 
 Nunca publiques ni subas el vídeo a ninguna red.
 
